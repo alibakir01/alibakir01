@@ -1,21 +1,24 @@
-![Muhammed Ali Bakır — Applied Machine Learning](./banner.svg)
+![Muhammed Ali Bakır — Applied Machine Learning](./banner.png)
 
-I study **Computer Engineering at Abdullah Gül University** (class of 2028). I build tools that help students search university documents in Turkish and security analysts investigate suspicious activity.
+<p align="center">
+  <strong>Computer Engineering · Abdullah Gül University · Class of 2028</strong><br>
+  <a href="https://www.linkedin.com/in/alibakr0">LinkedIn</a> &nbsp; · &nbsp; <a href="mailto:alibakir3850@gmail.com">Email</a> &nbsp; · &nbsp; Open to internships and research collaborations
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/alibakr0) · [Email](mailto:alibakir3850@gmail.com) · Open to internships and research collaborations
+## Featured work
 
-## Selected projects
+### [Archivus](https://github.com/alibakir01/AGU-Archivus) &nbsp; / &nbsp; Turkish language AI
 
-### Archivus · Turkish document search
+> “İkinci sınıf güz döneminde hangi dersleri alabilirim?”
 
-*Can I take this course next semester?* Archivus retrieves prerequisites, course descriptions and academic regulations from university documents to answer questions in Turkish.
+I built Archivus so students can ask questions like this in Turkish. It retrieves course descriptions, prerequisites and university regulations before generating an answer.
 
-[Abdullah Gül University →](https://github.com/alibakir01/AGU-Archivus)  ·  [Nevşehir Hacı Bektaş Veli University →](https://github.com/alibakir01/NEVU-Archivus)
+[Explore AGÜ ↗](https://github.com/alibakir01/AGU-Archivus) &nbsp; · &nbsp; [Explore NEVÜ ↗](https://github.com/alibakir01/NEVU-Archivus)
 
-### [SOC Analyzer](https://github.com/alibakir01/SOC-Analyzer) · Security analysis
+### [NYC rental demand](https://github.com/alibakir01/ML-Final) &nbsp; / &nbsp; ML research
 
-Combines unusual traffic patterns, flagged URLs and suspicious file indicators in one report so analysts can review related signals together.
+How well can tree-based ensembles forecast quarterly demand for short-term rentals in New York City? My [analysis and manuscript](https://github.com/alibakir01/ML-Final) use public data from Inside Airbnb.
 
-### [NYC rental demand forecasting](https://github.com/alibakir01/ML-Final) · Research
+### [SOC Analyzer](https://github.com/alibakir01/SOC-Analyzer) &nbsp; / &nbsp; Security
 
-I study how well tree-based ensembles predict quarterly demand for short-term rentals in New York City. The repository includes the analysis and manuscript, using public data from Inside Airbnb.
+I built a Python tool that brings traffic anomalies, flagged URLs and suspicious files into one report so analysts can investigate related events together.
